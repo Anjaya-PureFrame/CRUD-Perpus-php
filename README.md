@@ -3,8 +3,8 @@
 Aplikasi web CRUD sederhana untuk pengelolaan perpustakaan dengan menggunakan bahasa pemrograman **PHP Native (PDO)** dan **MySQL** sesuai studi kasus praktikum Basis Data.
 
 ## Fitur Utama
-- **Modul Buku**: Menampilkan daftar buku, pencarian berdasarkan judul/pengarang, tambah buku baru, ubah data buku (ID terkunci), dan hapus buku (dengan proteksi foreign key jika masih ada riwayat peminjaman).
-- **Modul Peminjaman**: Menampilkan transaksi peminjaman dengan `INNER JOIN`, filter status (`dipinjam` / `kembali`), penanda keterlambatan (> 7 hari), pencatatan peminjaman baru (otomatis mengurangi stok buku dalam transaksi database), pengembalian buku, dan penghapusan transaksi.
+- **Modul Buku**: Menampilkan sebuah daftar buku, pencarian berdasarkan judul/pengarang, tambah buku baru, ubah data buku (ID terkunci), dan hapus buku (dengan proteksi foreign key jika masih ada riwayat peminjaman).
+- **Modul Peminjaman**: Menampilkan transaksi peminjaman dengan `INNER JOIN`, filter status (`dipinjam` / `kembali`), penanda keterlambatan (> 7 hari), pencatatan peminjaman buku baru (otomatis mengurangi stok buku dalam transaksi database), pengembalian buku, dan penghapusan transaksi.
 
 ## Cara Menjalankan Aplikasi
 1. Letakkan folder `perpus-php` di dalam folder `htdocs` (XAMPP) atau `www` (Laragon).
