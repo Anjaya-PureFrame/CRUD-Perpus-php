@@ -1,6 +1,6 @@
 # Praktikum Basis Data - CRUD Sistem Informasi Perpustakaan (PHP Native)
 
-Aplikasi web CRUD sederhana untuk pengelolaan perpustakaan menggunakan **PHP Native (PDO)** dan **MySQL** sesuai studi kasus praktikum Basis Data.
+Aplikasi web CRUD sederhana untuk pengelolaan perpustakaan dengan menggunakan bahasa pemrograman **PHP Native (PDO)** dan **MySQL** sesuai studi kasus praktikum Basis Data.
 
 ## Fitur Utama
 - **Modul Buku**: Menampilkan daftar buku, pencarian berdasarkan judul/pengarang, tambah buku baru, ubah data buku (ID terkunci), dan hapus buku (dengan proteksi foreign key jika masih ada riwayat peminjaman).
